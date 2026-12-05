@@ -12,6 +12,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0A0B'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='30' fill='%23C9A362' text-anchor='middle'%3EPK%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<script src="site.js" defer></script>
 </head>
 <body>
 
@@ -31,7 +33,7 @@
       <h1>You've saved companies millions.<em>Your homepage should say so.</em></h1>
       <p class="lede">Most of your work comes from referrals. Before the first call, the CEO who got your name opens your homepage. <b>I rebuild it, and write your case studies, from your real client results.</b> Every number is approved by you.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="assets/sample-before-after.pdf" target="_blank" rel="noopener">See a before / after sample</a>
+        <a class="btn btn-gold" href="#sample">See a before / after sample</a>
         <a class="btn btn-line" href="https://www.linkedin.com/in/pavel-kamlyuk-339087454/" target="_blank" rel="noopener">Ask for a concept of your site</a>
       </div>
       <p class="note">Written questionnaire, no call needed · Delivered in 7 days</p>
@@ -43,53 +45,52 @@
 
 <section class="block" id="sample">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">The first ten seconds</div>
       <h2>Same CFO. Same results.<br>A different first impression.</h2>
-      <p>Left: the homepage most fractional CFOs have. Right: the same person, rebuilt from her own client results.</p>
+      <p>Drag the handle. Left of it is the homepage most fractional CFOs have. Right of it is the same person, rebuilt from her own client results.</p>
     </div>
-    <div class="pair">
-      <div>
+
+    <div class="compare reveal" id="compare" style="--pos: 50%">
+      <div class="cmp-top">
+        <span class="cmp-tag before">Before</span>
+        <span class="cmp-url"><i></i><i></i><i></i><b>whitman-advisory.com</b></span>
+        <span class="cmp-tag after">After</span>
+      </div>
+      <div class="cmp-view" data-vw="1280">
+        <iframe class="cmp-frame" scrolling="no" src="samples/after.html" title="After: the rebuilt homepage" tabindex="-1" aria-hidden="true"></iframe>
+        <div class="cmp-clip"><iframe class="cmp-frame" scrolling="no" src="samples/before.html" title="Before: a typical homepage" tabindex="-1" aria-hidden="true"></iframe></div>
+        <div class="cmp-line" aria-hidden="true"><span class="cmp-knob"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span></div>
+        <input class="cmp-range" type="range" min="0" max="100" value="50" step="1" aria-label="Move the divider between the before and after homepages">
+      </div>
+    </div>
+
+    <div class="sites">
+      <div class="site-card reveal">
         <div class="lab">Before <i></i></div>
-        <div class="browser">
-          <div class="bar"><i></i><i></i><i></i><span>whitman-advisory.com</span></div>
-          <div class="site s-before">
-            <div class="ph">stock photo: handshake over laptop</div>
-            <h4>Strategic Financial Leadership for Growing Businesses</h4>
-            <p>Fractional CFO services tailored to your unique needs. Let's unlock your company's full potential together.</p>
-            <span class="b">Book a Free Consultation</span>
-          </div>
-        </div>
+        <div class="thumb" data-vw="1280"><iframe scrolling="no" src="samples/before.html" title="Before site preview" tabindex="-1" aria-hidden="true" loading="lazy"></iframe><span class="open">Open the site <b>↗</b></span></div>
+        <p class="cap"><b>The homepage most fractional CFOs have.</b> A stock photo, a menu of services, and one next step: book a call.</p>
+        <a class="stretch" href="samples/before.html" data-open="before">Open the “before” site</a>
       </div>
-      <div>
+      <div class="site-card reveal">
         <div class="lab a">After <i></i></div>
-        <div class="browser">
-          <div class="bar"><i></i><i></i><i></i><span>whitman-advisory.com</span></div>
-          <div class="site s-after">
-            <div class="k">Fractional CFO · distributors &amp; manufacturers, $20–60M</div>
-            <h4>Your cash is already in the business. I find it in receivables and inventory.</h4>
-            <p>At a $38M industrial distributor, DSO went from 64 to 38 days in five months. That freed $2.7M without touching the credit line.</p>
-            <div class="proof">
-              <div><b>$2.7M</b><small>cash freed from working capital</small></div>
-              <div><b>21 → 6</b><small>days to close the month</small></div>
-              <div><b>$1.5M</b><small>revolver increase no longer needed</small></div>
-            </div>
-          </div>
-        </div>
+        <div class="thumb" data-vw="1280"><iframe scrolling="no" src="samples/after.html" title="After site preview" tabindex="-1" aria-hidden="true" loading="lazy"></iframe><span class="open">Open the site <b>↗</b></span></div>
+        <p class="cap"><b>The same CFO, rebuilt.</b> Her niche, her numbers, two case studies, and a next step that doesn't need a call.</p>
+        <a class="stretch" href="samples/after.html" data-open="after">Open the “after” site</a>
       </div>
     </div>
-    <p class="flag">Sample concept. Claire Whitman and her clients are fictional, and the numbers are illustrative.</p>
+    <p class="flag">Hover a site to scroll through it, click to open it full size with notes. Sample concept: Claire Whitman and her clients are fictional, and the numbers are illustrative.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">What a CEO checks</div>
       <h2>Three questions, answered before the first call.</h2>
       <p>These are the questions CEOs are told to ask before hiring a fractional CFO. They start asking them while reading your homepage.</p>
     </div>
-    <div class="qs">
+    <div class="reveal qs">
       <div><div class="q">"Have you done this for a company like mine?"</div><p>Your industries and revenue range, named in the first line, with one result to back them up.</p></div>
       <div><div class="q">"What happens after I sign?"</div><p>A plain outline of your first 90 days. Three lines are enough to lower the risk of saying yes.</p></div>
       <div><div class="q">"Did it actually work for someone?"</div><p>Before-and-after numbers, and the decision they made possible. Anonymized, but specific.</p></div>
@@ -99,17 +100,17 @@
 
 <section class="block band" id="how">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">Positioning &amp; Proof Kit</div>
       <h2>Your results already exist.<br>They're just not on the page yet.</h2>
       <p>One fixed package, built from what you've already done.</p>
     </div>
-    <div class="gets">
+    <div class="reveal gets">
       <div><div class="n">01</div><h3>Homepage</h3><p>Full copy and a clean page your developer can drop into your current site.</p></div>
       <div><div class="n">02</div><h3>Two case studies</h3><p>One page each, anonymized by default, built around before-and-after numbers.</p></div>
       <div><div class="n">03</div><h3>LinkedIn rewrite</h3><p>Headline, About and Featured, so your profile says what your homepage says.</p></div>
     </div>
-    <div class="rows">
+    <div class="reveal rows">
       <div class="r"><b>Your time</b><span>A written questionnaire about three clients. About an hour. <em>No call needed.</em></span></div>
       <div class="r"><b>Delivery</b><span>Seven days from your answers.</span></div>
       <div class="r"><b>Price</b><span>$750 for the first three clients, in exchange for honest feedback. $1,000 after that. <em>Half up front, half on delivery.</em></span></div>
@@ -120,11 +121,11 @@
 
 <section class="block">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">How I work</div>
       <h2>Rules I don't bend.</h2>
     </div>
-    <div class="rules">
+    <div class="reveal rules">
       <div><h3>You approve everything</h3><p>Nothing goes live until you've signed off on every sentence.</p></div>
       <div><h3>No invented numbers</h3><p>If you didn't give me a figure, it isn't on the page. No rounding up.</p></div>
       <div><h3>Anonymous by default</h3><p>Clients appear as industry, size and region unless they agree to be named.</p></div>
@@ -135,11 +136,11 @@
 
 <section class="block">
   <div class="wrap">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">Read before you reply</div>
       <h2>See the work, and the questions.</h2>
     </div>
-    <div class="docs">
+    <div class="reveal docs">
       <a class="doc" href="assets/sample-before-after.pdf" target="_blank" rel="noopener">
         <img src="assets/sample-cover.png" alt="Cover of the before and after sample" loading="lazy">
         <div><div class="t">Sample: same CFO, different first ten seconds</div><div class="d">A before/after homepage and a one-page case study for a fictional fractional CFO.</div><div class="m">Open PDF · 4 pages →</div></div>
@@ -154,7 +155,7 @@
 
 <section class="block" id="about">
   <div class="wrap about">
-    <div class="head">
+    <div class="head reveal">
       <div class="eyebrow">About</div>
       <h2>A small practice, on purpose.</h2>
     </div>
@@ -187,6 +188,29 @@
     <span>No cookies, no tracking. <a href="privacy.html">Privacy</a></span>
   </div>
 </footer>
+
+<div class="sticky" aria-hidden="true">
+  <div class="wrap">
+    <a class="name" href="#top" tabindex="-1">Pavel Kamlyuk</a>
+    <span class="s-mid">Homepages &amp; case studies for fractional CFOs and COOs</span>
+    <a class="btn btn-gold sm" href="https://www.linkedin.com/in/pavel-kamlyuk-339087454/" target="_blank" rel="noopener" tabindex="-1">Message me</a>
+  </div>
+</div>
+
+<dialog class="viewer" id="viewer" aria-label="Sample website">
+  <div class="v-bar">
+    <span class="v-dots"><i></i><i></i><i></i></span>
+    <div class="v-seg" role="group" aria-label="Version">
+      <button type="button" data-v="before">Before</button>
+      <button type="button" data-v="after">After</button>
+    </div>
+    <span class="v-url">whitman-advisory.com</span>
+    <label class="v-notes"><input type="checkbox" checked><span class="sw"></span><span class="t">Notes</span></label>
+    <a class="v-new" href="samples/after.html" target="_blank" rel="noopener">New tab ↗</a>
+    <button type="button" class="v-close" aria-label="Close">×</button>
+  </div>
+  <div class="v-body"><iframe class="v-frame" title="Sample website"></iframe></div>
+</dialog>
 
 </body>
 </html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-page="after">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Claire Whitman · Fractional CFO · Sample "after" homepage</title>
+<style>
+  :root {
+    --paper: #F7F4EE; --paper-2: #EFE9DE; --ink: #1C1F24; --ink-2: #3A3F48; --muted: #6E7178;
+    --line: #E1D9CA; --gold: #A9813F; --gold-l: #C9A362; --dark: #121315;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--sans); color: var(--ink); background: var(--paper); line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+  .k { font: 600 12px/1.4 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 500; letter-spacing: -.01em; }
+
+  .ribbon { background: var(--dark); color: #CFC8BA; font-size: 12px; text-align: center; padding: 7px 12px; letter-spacing: .02em; }
+
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 84px; border-bottom: 1px solid var(--line); }
+  .me { font: 500 22px/1 var(--serif); }
+  .me span { margin-left: 12px; font: 500 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  nav ul { display: flex; align-items: center; gap: 30px; list-style: none; font-size: 15px; color: var(--ink-2); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #FBF8F2; padding: 14px 22px; border-radius: 2px; font: 600 15px/1 var(--sans); }
+  .btn.gold { background: var(--gold-l); color: #15130F; }
+  .lnk { font: 600 15px/1 var(--sans); border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+
+  .hero .wrap { display: grid; grid-template-columns: 1.55fr 1fr; gap: 64px; padding-top: 84px; padding-bottom: 88px; align-items: start; }
+  .hero h1 { margin-top: 20px; font-size: 56px; line-height: 1.06; letter-spacing: -.02em; }
+  .hero h1 em { font-style: italic; font-weight: 400; color: var(--gold); }
+  .hero .lede { margin-top: 24px; font-size: 19px; color: var(--ink-2); max-width: 600px; }
+  .hero .lede b { color: var(--ink); }
+  .hero .ctas { margin-top: 34px; display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
+  .card { background: #FFFDF9; border: 1px solid var(--line); padding: 26px; box-shadow: 0 30px 60px -40px rgba(28,31,36,.45); }
+  .face { display: flex; align-items: center; gap: 16px; }
+  .face i { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, #D8CCB6, #B9A788); display: grid; place-items: center; font: italic 500 24px/1 var(--serif); color: #4A3F2C; font-style: italic; }
+  .face b { display: block; font: 500 21px/1.2 var(--serif); }
+  .face small { color: var(--muted); font-size: 13px; }
+  .card ul { margin-top: 20px; list-style: none; border-top: 1px solid var(--line); }
+  .card li { display: grid; grid-template-columns: 92px 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--ink-2); }
+  .card li span { color: var(--muted); font-size: 12px; letter-spacing: .1em; text-transform: uppercase; padding-top: 2px; }
+  .card .avail { margin-top: 16px; display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--ink-2); }
+  .card .avail::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #4E8B5F; box-shadow: 0 0 0 4px rgba(78,139,95,.15); }
+
+  .proof { background: var(--dark); color: #F3EEE4; }
+  .proof .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .proof .wrap > div { padding: 38px 24px 40px 0; }
+  .proof .wrap > div + div { padding-left: 24px; border-left: 1px solid #2A2B2F; }
+  .proof b { display: block; font: 500 46px/1 var(--serif); color: #FBF8F2; }
+  .proof b em { font-style: normal; color: var(--gold-l); }
+  .proof span { display: block; margin-top: 10px; font-size: 14px; color: #A7A29A; }
+
+  section { padding: 96px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  .head { max-width: 720px; }
+  .head h2 { margin-top: 12px; font-size: 40px; line-height: 1.12; }
+  .head p { margin-top: 14px; font-size: 17px; color: var(--muted); }
+
+  .fit { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
+  .fit > div { padding: 24px 26px 0 0; }
+  .fit > div + div { padding-left: 26px; border-left: 1px solid var(--line); }
+  .fit h3 { font-size: 23px; line-height: 1.2; }
+  .fit p { margin-top: 10px; color: var(--muted); font-size: 15px; }
+  .nofit { margin-top: 30px; font-size: 14px; color: var(--muted); }
+  .nofit b { color: var(--ink-2); }
+
+  .cases { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .case { background: #FFFDF9; border: 1px solid var(--line); padding: 32px; }
+  .case .q { margin-top: 14px; font: italic 400 24px/1.25 var(--serif); }
+  .case h4 { margin-top: 22px; font: 600 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+  .case p { margin-top: 8px; font-size: 15px; color: var(--ink-2); }
+  .case table { margin-top: 12px; width: 100%; border-collapse: collapse; font-size: 15px; }
+  .case th { text-align: left; font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); padding: 0 0 8px; border-bottom: 1px solid var(--ink); }
+  .case th + th, .case td + td { text-align: right; }
+  .case td { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .case td:last-child { font-weight: 700; }
+  .case .out { margin-top: 20px; padding: 16px 18px; background: var(--paper-2); font-size: 15px; }
+  .case .out b { display: block; font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+
+  .steps { margin-top: 44px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; }
+  .steps > div { padding: 0 30px 0 0; }
+  .steps > div + div { padding-left: 30px; border-left: 1px solid var(--line); }
+  .steps .d { font: 600 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); }
+  .steps h3 { margin-top: 14px; font-size: 26px; }
+  .steps p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+  .quote { text-align: center; }
+  .quote blockquote { max-width: 820px; margin: 0 auto; font: italic 400 38px/1.25 var(--serif); }
+  .quote cite { display: block; margin-top: 22px; font: 500 14px/1.4 var(--sans); font-style: normal; color: var(--muted); }
+
+  .about .wrap { display: grid; grid-template-columns: 1fr 1.3fr; gap: 64px; }
+  .about p { font-size: 17px; color: var(--ink-2); }
+  .about p + p { margin-top: 14px; }
+
+  .cta { background: var(--dark); color: #F3EEE4; text-align: center; border-top: 0; }
+  .cta h2 { font-size: 44px; line-height: 1.12; max-width: 800px; margin: 14px auto 0; }
+  .cta h2 em { font-style: italic; color: var(--gold-l); font-weight: 400; }
+  .cta p { margin: 18px auto 0; max-width: 560px; color: #A7A29A; font-size: 17px; }
+  .cta .btn { margin-top: 32px; }
+
+  footer { background: var(--dark); border-top: 1px solid #2A2B2F; color: #7E796F; font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 20px; padding-top: 24px; padding-bottom: 24px; flex-wrap: wrap; }
+
+  /* notes, switched on by the page that embeds this sample */
+  [data-note] { position: relative; }
+  html.notes [data-note] { outline: 2px dashed #2F7A4A; outline-offset: 6px; }
+  html.notes [data-note]::after { content: attr(data-note); position: absolute; z-index: 5; left: -8px; top: -12px; transform: translateY(-100%);
+    background: #2F7A4A; color: #fff; font: 600 13px/1.25 "Segoe UI", Arial, sans-serif; letter-spacing: 0; text-transform: none; font-style: normal; text-align: left;
+    padding: 6px 10px; border-radius: 4px; white-space: nowrap; box-shadow: 0 6px 16px -6px rgba(0,0,0,.4); }
+  html.notes .hero h1 { margin-top: 52px; }
+  html.notes .proof[data-note] { outline-offset: -6px; }
+  html.notes .proof[data-note]::after { top: 14px; left: auto; right: 14px; transform: none; }
+
+  @media (max-width: 860px) {
+    .wrap { padding: 0 22px; }
+    nav ul li.m-hide { display: none; }
+    nav .wrap { height: 68px; }
+    .me span { display: none; }
+    nav .btn { padding: 10px 14px; font-size: 13px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; padding-top: 52px; padding-bottom: 60px; }
+    .hero h1 { font-size: 38px; }
+    .hero .lede { font-size: 17px; }
+    .proof .wrap { grid-template-columns: 1fr 1fr; }
+    .proof .wrap > div { padding: 26px 14px 26px 0 !important; border-left: 0 !important; }
+    .proof .wrap > div:nth-child(even) { padding-left: 16px !important; border-left: 1px solid #2A2B2F !important; }
+    .proof b { font-size: 34px; }
+    .fit, .cases, .steps, .about .wrap { grid-template-columns: 1fr; }
+    .fit > div, .steps > div { padding: 22px 0 0 !important; border-left: 0 !important; }
+    .steps > div + div { margin-top: 24px; border-top: 1px solid var(--line); }
+    section { padding: 64px 0; }
+    .head h2, .cta h2 { font-size: 30px; }
+    .quote blockquote { font-size: 27px; }
+    .case { padding: 24px; }
+    html.notes [data-note]::after { white-space: normal; max-width: 260px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">Sample concept by Pavel Kamlyuk · Claire Whitman and her clients are fictional, the numbers are illustrative</div>
+
+<nav><div class="wrap">
+  <a class="me" href="#">Claire Whitman<span>Fractional CFO</span></a>
+  <ul>
+    <li class="m-hide"><a href="#results">Results</a></li>
+    <li class="m-hide"><a href="#how">First 90 days</a></li>
+    <li class="m-hide"><a href="#about">About</a></li>
+    <li><a class="btn" href="#contact">Send me your numbers</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="k" data-note="1 · Who it's for, in one line">Fractional CFO · Distributors &amp; manufacturers · $20–60M</div>
+      <h1 data-note="2 · A result, not a job title">Your cash is already in the business. <em>I find it in receivables and inventory.</em></h1>
+      <p class="lede">At a $38M industrial distributor, DSO went from 64 to 38 days in five months. <b>That freed $2.7M without touching the credit line.</b></p>
+      <div class="ctas">
+        <a class="btn" href="#contact">Send me your last three month-ends</a>
+        <a class="lnk" href="#results">Read the case study →</a>
+      </div>
+    </div>
+    <aside class="card" data-note="3 · A real person, not “we”">
+      <div class="face"><i>CW</i><div><b>Claire Whitman</b><small>Columbus, Ohio · fractional since 2015</small></div></div>
+      <ul>
+        <li><span>Before</span>CFO of a $140M building-products distributor</li>
+        <li><span>Clients</span>11 companies, 3 to 30 months each</li>
+        <li><span>Time</span>Two days a week, at most four clients</li>
+      </ul>
+      <div class="avail">One opening from February</div>
+    </aside>
+  </div>
+</header>
+
+<div class="proof" data-note="4 · Numbers from client work, each one approved">
+  <div class="wrap">
+    <div><b><em>$</em>2.7M</b><span>cash freed from working capital at one distributor</span></div>
+    <div><b>21 <em>→</em> 6</b><span>days to close the month</span></div>
+    <div><b><em>$</em>1.5M</b><span>credit-line increase the client no longer needed</span></div>
+    <div><b><em>$</em>1.1M</b><span>of inventory turned back into cash at a food manufacturer</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div class="k">Who I work with</div>
+      <h2>Companies that are growing and still short of cash at month-end.</h2>
+    </div>
+    <div class="fit">
+      <div><h3>Distributors and manufacturers</h3><p>$20–60M in revenue, with money tied up in receivables and stock.</p></div>
+      <div><h3>Owner-led</h3><p>The owner still signs off on most spending and wants one page of numbers they actually read.</p></div>
+      <div><h3>A bank asking questions</h3><p>Covenants are tight, or the next credit-line review is coming up.</p></div>
+    </div>
+    <p class="nofit"><b>Probably not a fit:</b> pre-revenue startups, or companies that need a full-time CFO in the building five days a week.</p>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="head">
+      <div class="k">Results</div>
+      <h2>Two companies, in their own words.</h2>
+      <p>Clients appear by industry, size and region. Every number was approved by the client.</p>
+    </div>
+    <div class="cases" data-note="5 · Proof without naming the client">
+      <article class="case">
+        <div class="k">Industrial distributor · $38M · US Midwest</div>
+        <div class="q">"We were growing and still short of cash every month-end."</div>
+        <h4>What I changed first</h4>
+        <p>Collections before cost-cutting: a weekly receivables review, credit terms by customer tier, and deposits on special orders.</p>
+        <table>
+          <tr><th>Measure</th><th>Before</th><th>After</th></tr>
+          <tr><td>Days sales outstanding</td><td>64</td><td>38</td></tr>
+          <tr><td>Days to close the month</td><td>21</td><td>6</td></tr>
+          <tr><td>Cash on hand</td><td>$0.4M</td><td>$3.1M</td></tr>
+        </table>
+        <div class="out"><b>What the CEO could do after</b>Drop a planned $1.5M credit-line increase. The bank meeting became a review instead of a request.</div>
+      </article>
+      <article class="case">
+        <div class="k">Food manufacturer · $24M · Ohio</div>
+        <div class="q">"Record sales, and we still couldn't make payroll without the line."</div>
+        <h4>What I changed first</h4>
+        <p>Inventory by SKU: cut the slow movers, set reorder points, and started a monthly sales-and-production meeting.</p>
+        <table>
+          <tr><th>Measure</th><th>Before</th><th>After</th></tr>
+          <tr><td>Inventory turns</td><td>4.1</td><td>5.1</td></tr>
+          <tr><td>Inventory on hand</td><td>$4.6M</td><td>$3.5M</td></tr>
+          <tr><td>Gross margin</td><td>22%</td><td>26%</td></tr>
+        </table>
+        <div class="out"><b>What the CEO could do after</b>Pay for a second packaging line from cash instead of a loan.</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="head" data-note="6 · What happens after they say yes">
+      <div class="k">The first 90 days</div>
+      <h2>What happens after you say yes.</h2>
+    </div>
+    <div class="steps">
+      <div><div class="d">Days 1–30</div><h3>Find the cash</h3><p>Receivables, inventory and payables, customer by customer. You see where the money is stuck within four weeks.</p></div>
+      <div><div class="d">Days 31–60</div><h3>Fix the close</h3><p>Month-end in under ten days, and one page of numbers you actually read.</p></div>
+      <div><div class="d">Days 61–90</div><h3>Plan ahead</h3><p>A 13-week cash forecast, and a bank package that answers questions before they're asked.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="wrap">
+    <blockquote>"The bank meeting became a review instead of a request."</blockquote>
+    <cite>CEO, industrial distributor, US Midwest · quoted with permission</cite>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="head"><div class="k">About</div><h2>Twenty years in distribution finance.</h2></div>
+    <div>
+      <p>Before going fractional, I was CFO of a $140M building-products distributor. I spent most of those years on the same problem: a business that sells more every year and somehow has less cash.</p>
+      <p>Now I work with up to four companies at a time, two days a week each. I'm in your numbers every week, not only at quarter-end.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="k">Next step</div>
+    <h2 data-note="7 · A next step that doesn't need a call">Send me your last three month-end reports. <em>I'll tell you where I'd look first.</em></h2>
+    <p>You get a written reply within two working days. No call needed unless you want one.</p>
+    <a class="btn gold" href="#">Email Claire →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Claire Whitman · Fractional CFO · Columbus, Ohio</span>
+    <span>Sample concept by Pavel Kamlyuk. The executive and the clients are fictional, and the numbers are illustrative.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, page = root.getAttribute('data-page');
+  function size() { try { parent.postMessage({ type: 'size', page: page, h: root.scrollHeight }, '*'); } catch (e) {} }
+  window.addEventListener('load', size);
+  window.addEventListener('resize', size);
+  window.addEventListener('message', function (e) { var d = e.data || {}; if (d.type === 'notes') root.classList.toggle('notes', !!d.on); });
+  if (/[?&]notes/.test(location.search)) root.classList.add('notes');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a'); if (!a) return;
+    var h = a.getAttribute('href');
+    if (h === '#') { e.preventDefault(); return; }
+    if (h && h.charAt(0) === '#') { var t = document.querySelector(h); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); } }
+  });
+})();
+</script>
+</body>
+</html>

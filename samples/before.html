@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en" data-page="before">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Whitman Advisory Group · Sample "before" homepage</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: #2A3442; background: #fff; line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+
+  .ribbon { background: #1C1F24; color: #CFC8BA; font-size: 12px; text-align: center; padding: 7px 12px; letter-spacing: .02em; }
+  .topbar { background: #F3F5F8; font-size: 13px; color: #6B7684; }
+  .topbar .wrap { display: flex; justify-content: flex-end; gap: 22px; height: 36px; align-items: center; }
+
+  nav { border-bottom: 1px solid #E8ECF1; }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+  .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 19px; color: #1F3A5F; }
+  .logo i { width: 34px; height: 34px; border-radius: 6px; background: linear-gradient(135deg, #3B82C4, #1F5C99); color: #fff; font-style: normal; display: grid; place-items: center; font-size: 18px; }
+  nav ul { display: flex; list-style: none; gap: 30px; font-size: 15px; color: #4A5563; }
+  .btn { display: inline-block; background: #3B82C4; color: #fff; padding: 12px 22px; border-radius: 4px; font-weight: 600; font-size: 15px; }
+  .btn.ghost { background: transparent; border: 2px solid #fff; padding: 10px 20px; }
+
+  .hero { position: relative; color: #fff; text-align: center; padding: 120px 0 130px;
+    background:
+      linear-gradient(rgba(18, 40, 70, .62), rgba(18, 40, 70, .62)),
+      radial-gradient(circle at 28% 38%, #D9E3EE 0, transparent 34%),
+      radial-gradient(circle at 66% 62%, #A8BDD2 0, transparent 40%),
+      radial-gradient(circle at 82% 22%, #E8EEF4 0, transparent 22%),
+      linear-gradient(135deg, #7393B3, #2E4E72); }
+  .hero .stock { position: absolute; right: 14px; bottom: 10px; font-size: 11px; color: rgba(255,255,255,.55); font-style: italic; }
+  .hero h1 { font-size: 46px; line-height: 1.2; font-weight: 700; max-width: 820px; margin: 0 auto; }
+  .hero p { margin: 20px auto 0; max-width: 640px; font-size: 19px; color: #E3EAF2; }
+  .hero .ctas { margin-top: 34px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+  section { padding: 84px 0; }
+  .center { text-align: center; }
+  h2 { font-size: 34px; line-height: 1.25; color: #1F3A5F; }
+  .sub { margin: 14px auto 0; max-width: 680px; color: #6B7684; font-size: 17px; }
+  .bar { width: 60px; height: 3px; background: #3B82C4; margin: 16px auto 0; }
+
+  .services { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  .card { border: 1px solid #E8ECF1; border-radius: 8px; padding: 30px 26px; text-align: center; box-shadow: 0 6px 20px -12px rgba(31,58,95,.25); }
+  .ic { width: 58px; height: 58px; margin: 0 auto; border-radius: 50%; background: #EAF2FA; display: grid; place-items: center; }
+  .ic svg { width: 28px; height: 28px; stroke: #3B82C4; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .card h3 { margin-top: 18px; font-size: 19px; color: #1F3A5F; }
+  .card p { margin-top: 8px; font-size: 15px; color: #6B7684; }
+
+  .stats { background: #1F3A5F; color: #fff; padding: 60px 0; }
+  .stats .wrap { display: grid; grid-template-columns: repeat(3, 1fr); text-align: center; }
+  .stats b { display: block; font-size: 44px; }
+  .stats span { color: #B9C8DA; font-size: 15px; text-transform: uppercase; letter-spacing: .08em; }
+
+  .why { margin-top: 48px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .why h3 { font-size: 20px; color: #1F3A5F; }
+  .why h3::before { content: "✓"; display: inline-grid; place-items: center; width: 26px; height: 26px; margin-right: 10px; border-radius: 50%; background: #3B82C4; color: #fff; font-size: 14px; }
+  .why p { margin-top: 10px; color: #6B7684; font-size: 15px; }
+
+  .testi { background: #F3F5F8; }
+  .quote { max-width: 720px; margin: 36px auto 0; background: #fff; border-radius: 8px; padding: 40px; text-align: center; box-shadow: 0 6px 20px -12px rgba(31,58,95,.25); }
+  .quote .stars { color: #F2B230; font-size: 20px; letter-spacing: 3px; }
+  .quote p { margin-top: 14px; font-size: 20px; font-style: italic; color: #2A3442; }
+  .quote .who { margin-top: 16px; font-size: 14px; color: #6B7684; font-style: normal; }
+
+  .cta { background: linear-gradient(135deg, #3B82C4, #1F5C99); color: #fff; text-align: center; }
+  .cta h2 { color: #fff; }
+  .cta p { margin-top: 12px; color: #DCE8F5; font-size: 17px; }
+  .cta .btn { margin-top: 28px; background: #fff; color: #1F5C99; }
+
+  footer { background: #14263F; color: #93A4B9; font-size: 14px; padding: 46px 0; }
+  footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; }
+  footer b { color: #fff; display: block; margin-bottom: 10px; }
+  footer .legal { grid-column: 1 / -1; border-top: 1px solid #22385A; padding-top: 18px; font-size: 13px; }
+
+  /* notes, switched on by the page that embeds this sample */
+  [data-note] { position: relative; }
+  html.notes [data-note] { outline: 2px dashed #E0632D; outline-offset: 6px; }
+  html.notes [data-note]::after { content: attr(data-note); position: absolute; z-index: 5; left: -8px; top: -12px; transform: translateY(-100%);
+    background: #E0632D; color: #fff; font: 600 13px/1.25 "Segoe UI", Arial, sans-serif; letter-spacing: 0; text-transform: none; font-style: normal; text-align: left;
+    padding: 6px 10px; border-radius: 4px; white-space: nowrap; box-shadow: 0 6px 16px -6px rgba(0,0,0,.4); }
+  html.notes [data-note].nr::after { left: auto; right: -8px; }
+
+  @media (max-width: 760px) {
+    .topbar, nav ul { display: none; }
+    nav .wrap { height: 64px; }
+    nav .btn { padding: 9px 14px; font-size: 13px; }
+    .hero { padding: 80px 0 90px; }
+    .hero h1 { font-size: 32px; }
+    .hero p { font-size: 17px; }
+    .services, .why, .stats .wrap, footer .wrap { grid-template-columns: 1fr; }
+    .stats .wrap { gap: 26px; }
+    section { padding: 64px 0; }
+    h2 { font-size: 28px; }
+    html.notes [data-note]::after { white-space: normal; max-width: 240px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="ribbon">Sample concept by Pavel Kamlyuk · Claire Whitman and her clients are fictional</div>
+<div class="topbar"><div class="wrap"><span>☎ (555) 010-4477</span><span>✉ info@whitman-advisory.com</span><span>Mon–Fri 9am–5pm</span></div></div>
+
+<nav><div class="wrap">
+  <a class="logo" href="#"><i>W</i>Whitman Advisory Group</a>
+  <ul><li>Home</li><li>About Us</li><li>Services</li><li>Blog</li><li>Contact</li></ul>
+  <a class="btn nr" href="#" data-note="1 · The only next step is a 30-minute call">Book a Free Consultation</a>
+</div></nav>
+
+<header class="hero">
+  <span class="stock">[stock photo: handshake over laptop]</span>
+  <div class="wrap">
+    <h1 data-note="2 · This headline fits any CFO in the country">Strategic Financial Leadership for Growing Businesses</h1>
+    <p>Fractional CFO services tailored to your unique needs. Let's unlock your company's full potential together.</p>
+    <div class="ctas"><a class="btn" href="#">Book a Free Consultation</a><a class="btn ghost" href="#">Learn More</a></div>
+  </div>
+</header>
+
+<section class="center">
+  <div class="wrap">
+    <h2>Welcome to Whitman Advisory Group</h2>
+    <div class="bar"></div>
+    <p class="sub" data-note="3 · Says “we”. Never says who she is">At Whitman Advisory Group, we believe every business deserves world-class financial guidance. Our team of experienced professionals is dedicated to helping you achieve your goals through tailored solutions and a commitment to excellence.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="center"><h2>Our Services</h2><div class="bar"></div></div>
+    <div class="services" data-note="4 · A menu of services, not a specialty">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Cash Flow Management</h3><p>We help you take control of your cash flow to drive growth and maximize profitability.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Financial Forecasting</h3><p>Accurate forecasts that give you the insights you need to plan for the future.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 4"/></svg></div><h3>Budgeting &amp; Planning</h3><p>Comprehensive budgets aligned with your strategic objectives and growth plans.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15l3-3 3 2 4-5"/></svg></div><h3>KPI Dashboards</h3><p>Real-time visibility into the metrics that matter most to your business.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div><h3>Strategic Planning</h3><p>A clear roadmap to help you reach your long-term business goals.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><h3>Fundraising Support</h3><p>Expert guidance to help you secure the capital you need to grow.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="stats" data-note="5 · Numbers about her firm, none about clients">
+  <div class="wrap">
+    <div><b>15+</b><span>Years of experience</span></div>
+    <div><b>50+</b><span>Happy clients</span></div>
+    <div><b>100%</b><span>Commitment</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="center"><h2>Why Choose Us?</h2><div class="bar"></div></div>
+    <div class="why">
+      <div><h3>Experience</h3><p>Our team brings years of experience across a wide range of industries.</p></div>
+      <div><h3>Integrity</h3><p>We hold ourselves to the highest standards of honesty and transparency.</p></div>
+      <div><h3>Partnership</h3><p>We work alongside you as a trusted partner every step of the way.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="testi">
+  <div class="wrap center">
+    <h2>What Our Clients Say</h2><div class="bar"></div>
+    <div class="quote" data-note="6 · No company, no result, no way to check">
+      <div class="stars">★★★★★</div>
+      <p>"Claire was a pleasure to work with! Highly recommend Whitman Advisory Group to any business owner."</p>
+      <div class="who">J.S., CEO</div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Ready to Take Your Business to the Next Level?</h2>
+    <p>Contact us today to schedule your free consultation.</p>
+    <a class="btn" href="#">Book a Free Consultation</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Whitman Advisory Group</b>Strategic financial leadership for growing businesses.</div>
+    <div><b>Quick Links</b>Home · About · Services · Contact</div>
+    <div><b>Contact</b>info@whitman-advisory.com<br>(555) 010-4477</div>
+    <div class="legal">© 2026 Whitman Advisory Group. All rights reserved. Sample concept: the firm, the executive and the clients are fictional.</div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement, page = root.getAttribute('data-page');
+  function size() { try { parent.postMessage({ type: 'size', page: page, h: root.scrollHeight }, '*'); } catch (e) {} }
+  window.addEventListener('load', size);
+  window.addEventListener('resize', size);
+  window.addEventListener('message', function (e) { var d = e.data || {}; if (d.type === 'notes') root.classList.toggle('notes', !!d.on); });
+  if (/[?&]notes/.test(location.search)) root.classList.add('notes');
+  document.addEventListener('click', function (e) { var a = e.target.closest('a'); if (a && a.getAttribute('href') === '#') e.preventDefault(); });
+})();
+</script>
+</body>
+</html>
