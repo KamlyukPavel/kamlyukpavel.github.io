@@ -4,9 +4,11 @@
   var hasIO = 'IntersectionObserver' in window;
 
   // Sample sites render at a desktop width (or a phone width on small screens) and are scaled down to fit their box.
-  function virtualWidth() { return mqNarrow.matches ? 420 : 1280; }
+  // On tablets the box is wider than a phone, so render at the box width instead of blowing a phone layout up.
+  function virtualWidth(box) { return mqNarrow.matches ? Math.max(420, box.clientWidth) : 1280; }
   function fit(box, frame, h) {
-    var vw = virtualWidth();
+    var vw = virtualWidth(box);
+    box._vw = vw;
     var s = box.clientWidth / vw;
     frame.style.transition = 'none';
     frame.style.width = vw + 'px';
@@ -81,7 +83,6 @@
 
   /* ---------- the two clickable sites: hover scrolls through the whole page ---------- */
   var thumbs = [].slice.call(document.querySelectorAll('.thumb'));
-  var lastVw = virtualWidth();
   thumbs.forEach(function (t) {
     var f = t.querySelector('iframe');
     t._h = 0;
@@ -91,12 +92,10 @@
     card.addEventListener('mouseleave', function () { scrollThumb(t, false); });
   });
   window.addEventListener('resize', function () {
-    var vw = virtualWidth();
     thumbs.forEach(function (t) {
-      if (vw !== lastVw) t._h = 0; // layout changes at a new width, so ask for the real height again
+      if (virtualWidth(t) !== t._vw) t._h = 0; // layout changes at a new width, so ask for the real height again
       fit(t, t.querySelector('iframe'), t._h);
     });
-    lastVw = vw;
   });
   function scrollThumb(t, on) {
     var f = t.querySelector('iframe'), s = f._s || 1;

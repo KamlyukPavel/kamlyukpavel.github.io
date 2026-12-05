@@ -205,7 +205,6 @@ footer a { color: #A9A49A; }
 @media (max-width: 860px) {
   nav .links a.hide-m { display: none; }
   .sites, .qs, .gets, .docs, .about { grid-template-columns: 1fr; }
-  .cmp-view { aspect-ratio: 3 / 4; }
   .cmp-top { grid-template-columns: 1fr 1fr; }
   .cmp-url { display: none; }
   .sites { gap: 40px; }
@@ -224,4 +223,4 @@ footer a { color: #A9A49A; }
   section.block { padding: 72px 0; }
   .hero .inner { padding: 56px 0 80px; }
 }
-@media (max-width: 520px) { .rules { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .rules { grid-template-columns: 1fr; } .cmp-view { aspect-ratio: 3 / 4; } }
