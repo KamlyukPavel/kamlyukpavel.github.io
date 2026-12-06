@@ -149,6 +149,27 @@
     dlg.addEventListener('close', function () { document.body.classList.remove('v-open'); vf.src = 'about:blank'; });
   }
 
+  /* ---------- slogan vs fact tabs ---------- */
+  var tabs = [].slice.call(document.querySelectorAll('.wf-tabs [role="tab"]'));
+  var pick = function (tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).classList.toggle('on', on);
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var j = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+      if (j === undefined) return;
+      e.preventDefault();
+      pick(tabs[(j + tabs.length) % tabs.length], true);
+    });
+  });
+
   /* ---------- sticky bar once the hero is gone ---------- */
   var hero = document.querySelector('header.hero');
   var sticky = document.querySelector('.sticky');
